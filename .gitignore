@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+
+# Model files (too large for GitHub — download from Google Drive)
+2_backend/models/master_model.h5
+2_backend/models/training_history.json
+
+# Node
+3_frontend/node_modules/
+3_frontend/build/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
